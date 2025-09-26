@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime</title>
+    <link rel="stylesheet" href="index.css" />
+    <link
+      rel="shortcut icon"
+      href="./imgs/71uQFlddeEL.jpg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="preloader">
+      <img src="./imgs/71uQFlddeEL.jpg" alt="Loading..." />
+    </div>
+
+    <nav>
+      <div class="logo">
+        <img src="./imgs/logo.png" alt="logo" />
+        <!-- <span>Anime <span class="red">Tube</span></span> -->
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="index.html">HOME</a>
+        </li>
+        <li>
+          <a href="#">Anime</a>
+          <div class="dropdown">
+            <a href="anime.html">Anime</a>
+            <a href="animed.html">Anime Details</a>
+          </div>
+        </li>
+
+        <li>
+          <a href="#">Manga</a>
+          <div class="dropdown">
+            <a href="manga.html">Manga</a>
+            <a href="mangad.html">Manga details</a>
+          </div>
+        </li>
+        <li>
+          <a href="#">Blog</a>
+          <div class="dropdown">
+            <a href="blog.html">Blog</a>
+            <a href="blogd.html">Blog Details</a>
+          </div>
+        </li>
+        <li>
+          <a href="#">Pages</a>
+          <div class="dropdown">
+            <a href="login.html">Login</a>
+            <a href="sign.html">Sigh Up</a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-icons">
+        <i class="fas fa-search" id="searchIcon" style="cursor: pointer"></i>
+        <div class="search-box" id="searchBox">
+          <input type="text" id="searchInput" placeholder="Search..." />
+          <i class="fas fa-times" id="closeSearch"></i>
+        </div>
+        <i class="fas fa-bell"></i>
+        <img src="./imgs/71uQFlddeEL.jpg" alt="profile" />
+      </div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+
+    <!-- ////////////////////////////////////////////////////////////////// -->
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- Background Video -->
+      <video autoplay muted loop>
+        <source
+          src="https://res.cloudinary.com/do94rnghf/video/upload/v1758887030/hero_banner_djwnoq.mp4"
+          type="video/mp4"
+        />
+        Your browser does not support the video tag.
+      </video>
+
+      <div class="overlay"></div>
+
+      <!-- Content -->
+      <div class="hero-content">
+        <h5>New Release</h5>
+        <h1>Naruto Clein</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur. Sed netus tortor hendrerit
+          massa sem nunc nam odio. Orci posuere id donec.
+        </p>
+        <div class="buttons">
+          <button class="btn play"><i class="fas fa-play"></i> Play Now</button>
+          <button class="btn info">
+            <i class="fas fa-info-circle"></i> More Info
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- /////////////////////////////////////////////////////////////////////////////////// -->
+    <!-- Trending Shows -->
+    <div class="section">
+      <h2>Trending Shows</h2>
+      <div class="see-all"><a href="#">See All &gt;</a></div>
+      <div class="grid-wrapper">
+        <div class="grid">
+          <div class="card">
+            <img src="./imgs/anime-01.jpg" alt="" />
+            <div class="card-info">
+              <h3>Attack on Titan</h3>
+              <p>Action, Dark Fantasy</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-02.jpg" alt="" />
+            <div class="card-info">
+              <h3>Naruto</h3>
+              <p>Action, Adventure</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-03.jpg" alt="" />
+            <div class="card-info">
+              <h3>My Hero Academia</h3>
+              <p>Action, Comedy</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-04.jpg" alt="" />
+            <div class="card-info">
+              <h3>One Piece</h3>
+              <p>Action, Fantasy</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-05.jpg" alt="" />
+            <div class="card-info">
+              <h3>Demon Slayer</h3>
+              <p>Dark Fantasy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- New Releases -->
+    <div class="section">
+      <h2>New Releases</h2>
+      <div class="see-all"><a href="#">See All &gt;</a></div>
+      <div class="grid-wrapper">
+        <div class="grid">
+          <div class="card">
+            <img src="./imgs/anime-06.jpg" alt="" />
+            <div class="card-info">
+              <h3>Death Note</h3>
+              <p>Mystery, Supernatural</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-07.jpg" alt="" />
+            <div class="card-info">
+              <h3>Fullmetal Alchemist</h3>
+              <p>Action, Steampunk</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-08.jpg" alt="" />
+            <div class="card-info">
+              <h3>Sword Art Online</h3>
+              <p>Adventure, Fantasy</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-09.jpg" alt="" />
+            <div class="card-info">
+              <h3>Tokyo Ghoul</h3>
+              <p>Action, Horror</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-10.jpg" alt="" />
+            <div class="card-info">
+              <h3>Komitsu Uhang</h3>
+              <p>Anime, Vernex</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Picks -->
+    <div class="section">
+      <h2>Top Picks According To Your Taste</h2>
+      <div class="see-all"><a href="#">See All &gt;</a></div>
+      <div class="grid-wrapper">
+        <div class="grid">
+          <div class="card">
+            <img src="./imgs/anime-11.jpg" alt="" />
+            <div class="card-info">
+              <h3>Gun Gale</h3>
+              <p>Genre</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-12.jpg" alt="" />
+            <div class="card-info">
+              <h3>Fire Force</h3>
+              <p>Genre</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-13.jpg" alt="" />
+            <div class="card-info">
+              <h3>Demon Slayer</h3>
+              <p>Genre</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-14.jpg" alt="" />
+            <div class="card-info">
+              <h3>Demon Slayer</h3>
+              <p>Genre</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./imgs/anime-15.jpg" alt="" />
+            <div class="card-info">
+              <h3>Fire Force</h3>
+              <p>Genre</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- //////////////////////////////////////////////////////////// -->
+    <main class="affected-banner">
+      <div class="affected-overlay"></div>
+      <div class="affected-box">
+        <div class="affected-tags">
+          <span class="affected-tag">Drama</span>
+          <span class="affected-tag">Thriller</span>
+          <span class="affected-tag">Violence</span>
+        </div>
+        <h1 class="affected-title">Naruto Sans</h1>
+        <p class="affected-text">
+          Lorem ipsum dolor sit amet consectetur. Sed netus tortor hendrerit
+          massa sem nunc nam odio. Orci posuere id donec.
+        </p>
+        <div class="affected-buttons">
+          <button class="affected-btn btn-red">
+            <i class="fa-solid fa-play"></i> Watch Trailer
+          </button>
+          <button class="affected-btn btn-gray">
+            <i class="fa-regular fa-bell"></i> Remind Me
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- //////////////////////////////////////////////////////////// -->
+    <div class="all">
+      <!-- Top Rated Section -->
+      <div class="anime-section-header">
+        <h2>Top Rated</h2>
+        <a href="#">See All ></a>
+      </div>
+
+      <!-- First Row -->
+      <div class="anime-movie-grid">
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-06.jpg" alt="Death Note" />
+          <div class="anime-movie-info">
+            <h3>Death Note</h3>
+            <p>Mystery, Supernatural</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-07.jpg" alt="Fullmetal Alchemist" />
+          <div class="anime-movie-info">
+            <h3>Fullmetal Alchemist</h3>
+            <p>Action, Adventure</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-08.jpg" alt="Sword Art Online" />
+          <div class="anime-movie-info">
+            <h3>Sword Art Online</h3>
+            <p>Action, Fantasy</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-09.jpg" alt="Tokyo Ghoul" />
+          <div class="anime-movie-info">
+            <h3>Tokyo Ghoul</h3>
+            <p>Horror, Supernatural</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-10.jpg" alt="Komitsu Uhang" />
+          <div class="anime-movie-info">
+            <h3>Komitsu Uhang</h3>
+            <p>Anime, Vervex</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- See More Button -->
+      <button class="anime-see-more" id="animeSeeMoreBtn">See More ▼</button>
+
+      <!-- Hidden Row -->
+      <div class="anime-movie-grid anime-hidden-row" id="animeExtraMovies">
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-01.jpg" alt="Attack on Titan" />
+          <div class="anime-movie-info">
+            <h3>Attack on Titan</h3>
+            <p>Action, Fantasy</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-02.jpg" alt="One Piece" />
+          <div class="anime-movie-info">
+            <h3>One Piece</h3>
+            <p>Adventure, Comedy</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-03.jpg" alt="Bleach" />
+          <div class="anime-movie-info">
+            <h3>Bleach</h3>
+            <p>Action, Supernatural</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-04.jpg" alt="Demon Slayer" />
+          <div class="anime-movie-info">
+            <h3>Demon Slayer</h3>
+            <p>Action, Thriller</p>
+          </div>
+        </div>
+
+        <div class="anime-movie-card">
+          <img src="./imgs/anime-05.jpg" alt="Black Clover" />
+          <div class="anime-movie-info">
+            <h3>Black Clover</h3>
+            <p>Action, Magic</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Genres -->
+      <h2>Series Genres</h2>
+      <div class="anime-genres">
+        <div class="anime-genre-card">
+          Drama <img src="./imgs/icon1.png" alt="" />
+        </div>
+        <div class="anime-genre-card">
+          Documentary <img src="./imgs/icon2.png" alt="" />
+        </div>
+        <div class="anime-genre-card">
+          Action <img src="./imgs/icon3.png" alt="" />
+        </div>
+        <div class="anime-genre-card">
+          Grand Theft <img src="./imgs/icon4.png" alt="" />
+        </div>
+        <div class="anime-genre-card">
+          Bomb & Crime <img src="./imgs/icon5.png" alt="" />
+        </div>
+        <div class="anime-genre-card">
+          Crime Thriller <img src="./imgs/icon6.png" alt="" />
+        </div>
+        <div class="anime-genre-card">
+          Car Racing <img src="./imgs/icon7.png" alt="" />
+        </div>
+        <div class="anime-genre-card">
+          Anime <img src="./imgs/icon8.png" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <!-- /////////////////////////////////////////////////////// -->
+    <section class="premiere-container">
+      <div class="premiere-content">
+        <!-- Left Side Text -->
+        <div class="premiere-text">
+          <h4>Premiere</h4>
+          <h1>Dragon Ball Z</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Sed netus tortor hendrerit
+            massa sem nunc nam odio. Orci posuere id donec.
+          </p>
+          <button class="premiere-btn">
+            <i class="fa-regular fa-bell"></i> Remind Me
+          </button>
+        </div>
+
+        <!-- Right Side Video -->
+        <div class="premiere-video">
+          <video autoplay muted loop playsinline>
+            <source
+              src="https://res.cloudinary.com/do94rnghf/video/upload/v1758887009/banner_2-vid_jhu3b7.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ///////////////////////////////////////////////////////// -->
+    <div class="alz">
+      <h1>Blog</h1>
+      <div class="blog-container">
+        <div class="blog-card">
+          <img src="./imgs/anime-01.jpg" alt="Blog 1" />
+          <div class="blog-content">
+            <h3>Komitsu Uhang</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur. Sed sed et felis morbi.
+            </p>
+            <div class="blog-footer">
+              <span>2 min read</span>
+              <span>1 Day Ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <img src="./imgs/anime-02.jpg" alt="Blog 2" />
+          <div class="blog-content">
+            <h3>Komitsu Uhang</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur. Sed sed et felis morbi.
+            </p>
+            <div class="blog-footer">
+              <span>2 min read</span>
+              <span>1 Day Ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <img src="./imgs/anime-03.jpg" alt="Blog 3" />
+          <div class="blog-content">
+            <h3>Komitsu Uhang</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur. Sed sed et felis morbi.
+            </p>
+            <div class="blog-footer">
+              <span>2 min read</span>
+              <span>1 Day Ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- //////////////////////////////////////////////////////////// -->
+
+    <footer>
+      <div class="footer-container">
+        <!-- Left side -->
+        <div class="footer-left">
+          <span class="pretitle">Start Your Entertainment Journey</span>
+          <h2>Start Your Entertainment Journey</h2>
+          <div class="email-box">
+            <input type="email" placeholder="Your Email" />
+            <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+          <div class="brand">
+            <img src="./imgs/logo.png" alt="Logo" />
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Magna at in nunc viverra.
+            Felis nascetur nulla at viverra egestas.
+          </p>
+        </div>
+
+        <!-- Right side -->
+        <div class="footer-right">
+          <div class="footer-banner">
+            <img src="./imgs/pngwing.com1.png" alt="Banner" />
+          </div>
+          <div class="footer-links">
+            <div>
+              <h4>Menu</h4>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="anime.html">Anime</a></li>
+                <li><a href="manga.html">Manga</a></li>
+                <li><a href="blog.html">Blog</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Policies</h4>
+              <ul>
+                <li><a href="#">Terms and Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Cookie Policy</a></li>
+              </ul>
+            </div>
+            <div class="contact">
+              <h4>Have a Chat!</h4>
+              <p>midet816@gmail.com</p>
+              <h4>Follow Us</h4>
+              <div class="socials">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ///////////////////////////////////// -->
+    <!-- Back to Top Button -->
+    <button id="backToTop"><i class="fas fa-arrow-up"></i></button>
+  </body>
+  <script src="index.js"></script>
+</html>

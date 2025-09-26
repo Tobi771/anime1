@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime</title>
+    <link rel="stylesheet" href="manga.css" />
+    <link
+      rel="shortcut icon"
+      href="./imgs/71uQFlddeEL.jpg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <img src="./imgs/logo.png" alt="logo" />
+        <!-- <span>Anime <span class="red">Tube</span></span> -->
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="index.html">HOME</a>
+        </li>
+        <li>
+          <a href="#">Anime</a>
+          <div class="dropdown">
+            <a href="anime.html">Anime</a>
+            <a href="animed.html">Anime Details</a>
+          </div>
+        </li>
+
+        <li>
+          <a href="#">Manga</a>
+          <div class="dropdown">
+            <a href="manga.html">Manga</a>
+            <a href="mangad.html">Manga Details</a>
+          </div>
+        </li>
+        <li>
+          <a href="#">Blog</a>
+          <div class="dropdown">
+            <a href="blog.html">Blog</a>
+            <a href="blogd.html">Blog Details</a>
+          </div>
+        </li>
+        <li>
+          <a href="#">Pages</a>
+          <div class="dropdown">
+            <a href="login.html">Login</a>
+            <a href="sign.html">SignUp</a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-icons">
+        <i class="fas fa-search" id="searchIcon" style="cursor: pointer"></i>
+        <div class="search-box" id="searchBox">
+          <input type="text" id="searchInput" placeholder="Search..." />
+          <i class="fas fa-times" id="closeSearch"></i>
+        </div>
+        <i class="fas fa-bell"></i>
+        <img src="./imgs/71uQFlddeEL.jpg" alt="profile" />
+      </div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+    <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+    <section class="section">
+      <div class="content">
+        <h2>New Episodes</h2>
+        <div class="cards">
+          <!-- Card 1 -->
+          <div class="card">
+            <img src="./imgs/banner.jpg" alt="Komitsu Uhang" />
+            <div class="card-info">
+              <h3>Komitsu Uhang</h3>
+              <p class="author">John Doe</p>
+              <p class="desc">
+                Lorem ipsum dolor sit amet consectetur. Sed sed et felis morbi
+                velest auctor est pulvinar...
+              </p>
+              <div class="meta">
+                <span class="ep">Ep. #158</span>
+                <span>Aug 9th, 2024</span>
+                <button class="preview-btn">Preview</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card">
+            <img src="./imgs/anime-07.jpg" alt="Komitsu Uhang" />
+            <div class="card-info">
+              <h3>Komitsu Uhang</h3>
+              <p class="author">John Doe</p>
+              <p class="desc">
+                Lorem ipsum dolor sit amet consectetur. Sed sed et felis morbi
+                velest auctor est pulvinar...
+              </p>
+              <div class="meta">
+                <span class="ep">Ep. #158</span>
+                <span>Aug 9th, 2024</span>
+                <button class="preview-btn">Preview</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+    <div class="all">
+      <div class="wrapper">
+        <h2>Made For You</h2>
+        <div class="grid">
+          <!-- 15 images -->
+          <div class="thumb">
+            <img src="./imgs/anime-01.jpg" alt="" />
+            <div class="info">
+              <h3>The Rising Hero</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-02.jpg" alt="" />
+            <div class="info">
+              <h3>Clannad</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-03.jpg" alt="" />
+            <div class="info">
+              <h3>Haikyuu!!</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-04.jpg" alt="" />
+            <div class="info">
+              <h3>Black Clover</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-05.jpg" alt="" />
+            <div class="info">
+              <h3>Spirited Away</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+
+          <div class="thumb">
+            <img src="./imgs/anime-06.jpg" alt="" />
+            <div class="info">
+              <h3>Psycho-Pass</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-07.jpg" alt="" />
+            <div class="info">
+              <h3>Vinland Saga</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-08.jpg" alt="" />
+            <div class="info">
+              <h3>Jujutsu Kaisen</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-09.jpg" alt="" />
+            <div class="info">
+              <h3>Attack on Titan</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-10.jpg" alt="" />
+            <div class="info">
+              <h3>Jujutsu Kaisen</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+
+          <div class="thumb">
+            <img src="./imgs/anime-11.jpg" alt="" />
+            <div class="info">
+              <h3>Naruto</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-12.jpg" alt="" />
+            <div class="info">
+              <h3>Angel Beats!</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-13.jpg" alt="" />
+            <div class="info">
+              <h3>Blue Exorcist</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-14.jpg" alt="" />
+            <div class="info">
+              <h3>Jujutsu Kaisen</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+          <div class="thumb">
+            <img src="./imgs/anime-15.jpg" alt="" />
+            <div class="info">
+              <h3>Tokyo Ghoul</h3>
+              <p>Ep. #23</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- //////////////////////////////////////////////////////////// -->
+
+    <footer>
+      <div class="footer-container">
+        <!-- Left side -->
+        <div class="footer-left">
+          <span class="pretitle">Start Your Entertainment Journey</span>
+          <h2>Start Your Entertainment Journey</h2>
+          <div class="email-box">
+            <input type="email" placeholder="Your Email" />
+            <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+          <div class="brand">
+            <img src="./imgs/logo.png" alt="Logo" />
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Magna at in nunc viverra.
+            Felis nascetur nulla at viverra egestas.
+          </p>
+        </div>
+
+        <!-- Right side -->
+        <div class="footer-right">
+          <div class="footer-banner">
+            <img src="./imgs/pngwing.com1.png" alt="Banner" />
+          </div>
+          <div class="footer-links">
+            <div>
+              <h4>Menu</h4>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="anime.html">Anime</a></li>
+                <li><a href="manga.html">Manga</a></li>
+                <li><a href="blog.html">Blog</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Policies</h4>
+              <ul>
+                <li><a href="#">Terms and Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Cookie Policy</a></li>
+              </ul>
+            </div>
+            <div class="contact">
+              <h4>Have a Chat!</h4>
+              <p>midet816@gmail.com</p>
+              <h4>Follow Us</h4>
+              <div class="socials">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ///////////////////////////////////// -->
+    <!-- Back to Top Button -->
+    <button id="backToTop"><i class="fas fa-arrow-up"></i></button>
+  </body>
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("show");
+    }
+
+    // Search functionality (unchanged)
+    const searchIcon = document.getElementById("searchIcon");
+    const searchBox = document.getElementById("searchBox");
+    const closeSearch = document.getElementById("closeSearch");
+    const searchInput = document.getElementById("searchInput");
+
+    searchIcon.addEventListener("click", () => {
+      searchBox.style.display = "flex";
+      searchInput.focus();
+    });
+
+    closeSearch.addEventListener("click", () => {
+      searchBox.style.display = "none";
+      searchInput.value = "";
+    });
+
+    // When user presses Enter inside the search input
+    searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        const query = searchInput.value.trim();
+        if (query) {
+          // Redirect to your own search page
+          window.location.href = `error.html?q=${encodeURIComponent(query)}`;
+        }
+      }
+    });
+
+    ///////////////////////////
+    document.addEventListener("DOMContentLoaded", () => {
+      // existing toggleMenu function (keeps current behavior)
+      window.toggleMenu = function () {
+        document.getElementById("navLinks").classList.toggle("show");
+      };
+
+      const navLinks = document.getElementById("navLinks");
+
+      // Add click toggle behavior for li items that contain .dropdown
+      document.querySelectorAll("#navLinks > li").forEach((li) => {
+        const dropdown = li.querySelector(".dropdown");
+        const link = li.querySelector("a");
+
+        if (dropdown && link) {
+          // If parent link is just a '#', or you want click to open submenu on mobile:
+          link.addEventListener("click", (e) => {
+            if (window.innerWidth <= 850) {
+              // Prevent navigation for parent items and toggle open state
+              e.preventDefault();
+              li.classList.toggle("open");
+            }
+          });
+        }
+      });
+
+      // Optional: close mobile menu + close open dropdowns when clicking outside
+      document.addEventListener("click", (e) => {
+        const isInsideMenu =
+          navLinks.contains(e.target) || e.target.closest(".menu-toggle");
+        if (!isInsideMenu && window.innerWidth <= 850) {
+          document.getElementById("navLinks").classList.remove("show");
+          document
+            .querySelectorAll("#navLinks li.open")
+            .forEach((item) => item.classList.remove("open"));
+        }
+      });
+
+      // Clean up classes when resizing to desktop
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 850) {
+          document.getElementById("navLinks").classList.remove("show");
+          document
+            .querySelectorAll("#navLinks li.open")
+            .forEach((item) => item.classList.remove("open"));
+        }
+      });
+    });
+    1;
+
+    // ✅ Highlight parent only
+    document.addEventListener("DOMContentLoaded", function () {
+      let currentPage = window.location.pathname.split("/").pop();
+      if (!currentPage) currentPage = "index.html"; // root is home
+
+      // Remove all old active states
+      document
+        .querySelectorAll(".nav-links a")
+        .forEach((a) => a.classList.remove("active"));
+
+      // Case 1: Home
+      if (currentPage === "index.html") {
+        const homeLink = document.querySelector(
+          '.nav-links a[href="index.html"]'
+        );
+        if (homeLink) homeLink.classList.add("active");
+        return;
+      }
+
+      // Case 2: Dropdowns
+      document.querySelectorAll(".nav-links li").forEach((li) => {
+        const parentLink = li.querySelector(':scope > a[href="#"]');
+        const childLinks = li.querySelectorAll(".dropdown a");
+
+        childLinks.forEach((child) => {
+          let href = child.getAttribute("href");
+          if (!href) return;
+
+          let linkPage = href.split("/").pop().split("?")[0].split("#")[0];
+          if (!linkPage) linkPage = "index.html";
+
+          if (linkPage === currentPage && parentLink) {
+            parentLink.classList.add("active"); // ✅ only parent is red
+          }
+        });
+      });
+    });
+
+    // Back to Top Button
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTop.style.display = "flex"; // show button
+      } else {
+        backToTop.style.display = "none"; // hide button
+      }
+    });
+
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    });
+  </script>
+</html>

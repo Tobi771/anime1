@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime</title>
+    <link rel="stylesheet" href="animed.css" />
+    <link
+      rel="shortcut icon"
+      href="./imgs/71uQFlddeEL.jpg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <img src="./imgs/logo.png" alt="logo" />
+        <!-- <span>Anime <span class="red">Tube</span></span> -->
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="index.html">HOME</a>
+        </li>
+        <li>
+          <a href="#">Anime</a>
+          <div class="dropdown">
+            <a href="anime.html">Anime</a>
+            <a href="#">Anime Details</a>
+          </div>
+        </li>
+
+        <li>
+          <a href="#">Manga</a>
+          <div class="dropdown">
+            <a href="manga.html">Manga</a>
+            <a href="mangad.html">Manga Details</a>
+          </div>
+        </li>
+        <li>
+          <a href="#">Blog</a>
+          <div class="dropdown">
+            <a href="blog.html">Blog</a>
+            <a href="blogd.html">Blog Details</a>
+          </div>
+        </li>
+        <li>
+          <a href="#">Pages</a>
+          <div class="dropdown">
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-icons">
+        <i class="fas fa-search" id="searchIcon" style="cursor: pointer"></i>
+        <div class="search-box" id="searchBox">
+          <input type="text" id="searchInput" placeholder="Search..." />
+          <i class="fas fa-times" id="closeSearch"></i>
+        </div>
+        <i class="fas fa-bell"></i>
+        <img src="./imgs/71uQFlddeEL.jpg" alt="profile" />
+      </div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+    <!-- /////////////////////////////////////////////////////////////////////////////// -->
+    <div class="bg-video-container">
+      <video autoplay muted loop playsinline>
+        <source
+          src="https://res.cloudinary.com/do94rnghf/video/upload/v1758888107/Jinwoo_Vs_Beru_Twixtor_Without_CC_V2_txoc5s.mp4"
+          type="video/mp4"
+        />
+        <!-- fallback image -->
+        <img src="anime-scene.jpg" alt="Background" />
+      </video>
+    </div>
+  </body>
+  <!-- ///////////////////////////////gg//////////////////////////////////////////// -->
+  <div class="lost-kingdom">
+    <h2>The Lost Kingdom</h2>
+
+    <!-- Session Row -->
+    <div class="session-row">
+      <div class="left-info">
+        <img src="./imgs/Ellipse_1.png" alt="profile" />
+        <div class="session-info">
+          <div class="title-row">
+            <strong>Pre-Match Session</strong>
+            <button class="follow-btn">Follow Now</button>
+          </div>
+          <span>Mr.Lowlander</span>
+        </div>
+      </div>
+
+      <div class="right-actions">
+        <div class="post-actions">
+          <span><i class="fa-regular fa-thumbs-up"></i> 17K</span>
+          <span><i class="fa-regular fa-comment"></i> 17K</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Description -->
+    <p>
+      Lorem ipsum dolor sit amet consectetur. Turpis sapien in lacus in
+      venenatis interdum id. Sed magna sagittis vitae odio tincidunt nullam.
+      Porttitor congue scelerisque tempor adipiscing sem. Pretium hac nibh arcu
+      euismod enim habitasse ipsum aenean. Tincidunt dictum enim felis ipsum
+      vestibulum sed
+    </p>
+
+    <!-- Comment Input -->
+    <div class="comment-bar">
+      <img src="./imgs/Ellipse_2.png" alt="user" />
+      <input
+        type="text"
+        class="comment-input"
+        placeholder="Write a comment..."
+      />
+      <button>Post</button>
+    </div>
+
+    <!-- Comments -->
+    <div class="comments">
+      <h3>3 Comments</h3>
+
+      <div class="comment">
+        <img src="./imgs/Ellipse_2.png" alt="user" />
+        <div class="comment-body">
+          <h4>John Paul</h4>
+          <span>08 JAN 2024</span>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Pharetra luctus in dignissim
+            amet. Dignissim adipiscing amet praesent nec libero ultrices ac
+            ullamcorper.
+          </p>
+        </div>
+        <div class="reply">Reply</div>
+      </div>
+
+      <div class="comment">
+        <img src="./imgs/Ellipse_3.png" alt="user" />
+        <div class="comment-body">
+          <h4>Sarah Johnson</h4>
+          <span>08 JAN 2024</span>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Pharetra luctus in dignissim
+            amet. Dignissim adipiscing amet praesent nec libero ultrices ac
+            ullamcorper.
+          </p>
+        </div>
+        <div class="reply">Reply</div>
+      </div>
+
+      <div class="comment">
+        <img src="./imgs/Ellipse_4.png" alt="user" />
+        <div class="comment-body">
+          <h4>James Michael</h4>
+          <span>08 JAN 2024</span>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Pharetra luctus in dignissim
+            amet. Dignissim adipiscing amet praesent nec libero ultrices ac
+            ullamcorper.
+          </p>
+        </div>
+        <div class="reply">Reply</div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="header">
+      <h2>Top Picks For You</h2>
+      <a href="#">See All &gt;</a>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="./imgs/anime-02.jpg" alt="Attack on Titan" />
+        <div class="card-info">
+          <h3>Attack on Titan</h3>
+          <p>Action, Dark Fantasy</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./imgs/anime-01.jpg" alt="Naruto" />
+        <div class="card-info">
+          <h3>Naruto</h3>
+          <p>Action, Adventure</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./imgs/anime-10.jpg" alt="My Hero Academia" />
+        <div class="card-info">
+          <h3>My Hero Academia</h3>
+          <p>Action, Superhero, Comedy</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./imgs/anime-06.jpg" alt="One Piece" />
+        <div class="card-info">
+          <h3>One Piece</h3>
+          <p>Action, Adventure, Fantasy</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./imgs/anime-05.jpg" alt="Demon Slayer" />
+        <div class="card-info">
+          <h3>Demon Slayer</h3>
+          <p>Dark Fantasy, Supernatural</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- //////////////////////////////////////////////////////////// -->
+
+  <footer>
+    <div class="footer-container">
+      <!-- Left side -->
+      <div class="footer-left">
+        <span class="pretitle">Start Your Entertainment Journey</span>
+        <h2>Start Your Entertainment Journey</h2>
+        <div class="email-box">
+          <input type="email" placeholder="Your Email" />
+          <button><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+        <div class="brand">
+          <img src="./imgs/logo.png" alt="Logo" />
+        </div>
+        <p>
+          Lorem ipsum dolor sit amet consectetur. Magna at in nunc viverra.
+          Felis nascetur nulla at viverra egestas.
+        </p>
+      </div>
+
+      <!-- Right side -->
+      <div class="footer-right">
+        <div class="footer-banner">
+          <img src="./imgs/pngwing.com1.png" alt="Banner" />
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="anime.html">Anime</a></li>
+              <li><a href="manga.html">Manga</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Policies</h4>
+            <ul>
+              <li><a href="#">Terms and Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+            </ul>
+          </div>
+          <div class="contact">
+            <h4>Have a Chat!</h4>
+            <p>midet816@gmail.com</p>
+            <h4>Follow Us</h4>
+            <div class="socials">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-telegram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- ///////////////////////////////////// -->
+  <!-- Back to Top Button -->
+  <button id="backToTop"><i class="fas fa-arrow-up"></i></button>
+  <script src="animed.js"></script>
+</html>
